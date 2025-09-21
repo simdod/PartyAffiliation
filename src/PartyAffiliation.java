@@ -39,7 +39,7 @@ public class PartyAffiliation
         }
         else
         {
-            System.out.println("You get an Other."); 
+            System.out.println("You get an Other.");
         }
 
 
